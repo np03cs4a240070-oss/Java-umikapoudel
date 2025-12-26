@@ -3,6 +3,7 @@ public class Utils {
 	public static void main(String[] args) {
 		System.out.println("Util class");
 		System.out.println("modified");
+		System.out.println("update from branch B");
 	}
 }
 
