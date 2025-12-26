@@ -7,5 +7,8 @@ public class Utils {
 
 //new branch ma switch
 //git checkout -b <name>
-//switch to a branch
+//switch only
 //git branch <name>
+//git checkout <name>
+//merge
+//git merge <name>
