@@ -2,6 +2,7 @@ package week7;
 public class Utils {
 	public static void main(String[] args) {
 		System.out.println("Util class");
+		System.out.println("modified");
 	}
 }
 
